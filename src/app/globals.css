@@ -1,3 +1,4 @@
+
 @import "tailwindcss";
 
 :root {
@@ -16,6 +17,20 @@
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+  }
+}
+
+@layer base {
+  input,
+  textarea,
+  select {
+    color: #171717;
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: #737373;
+    opacity: 1;
   }
 }
 
