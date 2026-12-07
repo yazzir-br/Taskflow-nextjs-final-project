@@ -16,24 +16,10 @@ TaskFlow is a full-stack task management application built with Next.js 15. It a
 - **File Attachments:** Upload and manage task attachments.
 - **Data Security:** Protect user accounts and ensure users can only access their own tasks.
 
+
 ## Technology Stack
 
-|---|---|
-| Next.js 15 | Full-stack framework |
-| TypeScript | Type safety |
-| Tailwind CSS v4 | Styling |
-| NextAuth.js v4 | Authentication |
-| MongoDB Atlas | Cloud database |
-| Mongoose | Database modeling |
-| bcryptjs | Password hashing |
-| Zod | Data validation |
-| React Hook Form | Form management |
-| Uploadthing | File uploads |
-| Lucide React | Icons |
-| Sonner | Notifications |
-| Vercel | Deployment |
-
-
+TaskFlow is built with Next.js 15 and TypeScript. It uses Tailwind CSS v4 for styling, NextAuth.js for authentication, MongoDB Atlas and Mongoose for database management, bcryptjs for password hashing, and Zod for validation. React Hook Form handles forms, Uploadthing manages file uploads, Lucide React provides icons, Sonner displays notifications, and Vercel is used for deployment.
 
 
 ## Database
@@ -56,6 +42,7 @@ Each task is associated with its owner to ensure data isolation between users.
 - Authentication checks on task API endpoints.
 - User ownership verification for task operations.
 - Environment variables for sensitive configuration.
+
 
 ## Deployment
 
