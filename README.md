@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TaskFlow – Task Management Application
 
-## Getting Started
+TaskFlow is a full-stack task management application built with Next.js 15. It allows users to manage their daily tasks, organize work by status and priority, track deadlines, and attach files to tasks.
 
-First, run the development server:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **User Authentication:** Register and log in using email and password.
+- **Dashboard:** View task statistics and recent tasks.
+- **Task Management:** Create, view, update, and delete tasks.
+- **Task Status:** Organize tasks into Todo, In Progress, and Completed.
+- **Task Priority:** Set Low, Medium, or High priority.
+- **Due Dates:** Assign deadlines to tasks.
+- **Search and Filtering:** Search tasks and filter by status and priority.
+- **Pagination:** Navigate through task lists.
+- **File Attachments:** Upload and manage task attachments.
+- **Data Security:** Protect user accounts and ensure users can only access their own tasks.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Technology Stack
 
-## Learn More
+| Technology | Purpose |
+|---|---|
+| Next.js 15 | Full-stack framework |
+| TypeScript | Type safety |
+| Tailwind CSS v4 | Styling |
+| NextAuth.js v4 | Authentication |
+| MongoDB Atlas | Cloud database |
+| Mongoose | Database modeling |
+| bcryptjs | Password hashing |
+| Zod | Data validation |
+| React Hook Form | Form management |
+| Uploadthing | File uploads |
+| Lucide React | Icons |
+| Sonner | Notifications |
+| Vercel | Deployment |
 
-To learn more about Next.js, take a look at the following resources:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Database
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+TaskFlow uses MongoDB Atlas with Mongoose.
 
-## Deploy on Vercel
+It includes two main data models:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **User:** Stores registered user information and hashed passwords.
+- **Task:** Stores task details, status, priority, due dates, attachments, and user ownership.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Each task is associated with its owner to ensure data isolation between users.
+
+## Authentication and Security
+
+- Credentials-based authentication using NextAuth.js.
+- Password hashing with bcryptjs.
+- Server-side validation using Zod.
+- Protected dashboard routes.
+- Authentication checks on task API endpoints.
+- User ownership verification for task operations.
+- Environment variables for sensitive configuration.
+
+
+## Deployment
+
+TaskFlow is deployed using Vercel.
+
+
+## Live Application
+
+Visit the deployed application:
+
+https://nextjs-finalproject-taskflow.vercel.app/login
+
+---
+
+**TaskFlow – Organize Your Tasks, Manage Your Time, and Stay Productive.**
